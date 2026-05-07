@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elite Motors - Luxury Showroom</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Elite Motors</h1>
+    </header>
+
+    <main>
+        <section class="product-card">
+            <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&q=80&w=600" alt="Luxury Sports Car">
+            <h2>Aurelius GT-S</h2>
+            <p class="price">$245,000</p>
+            <p class="description">Experience the pinnacle of engineering and luxury. 700HP, 0-60 in 2.8s.</p>
+            <button class="buy-btn">Order Now</button>
+        </section>
+
+        <section class="product-card">
+            <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwww.conceptcarz.com%2Fimages%2FFerrari%2Fferrari-12cilindri-1280.jpg&f=1&nofb=1&ipt=8bb69790e10843003d41bb36abfdadd7419da6884a716a833f46f37bdeddc5e1" alt="Luxury Sports Car">
+            <h2>Ferrari 2025 Concept</h2>
+            <p class="price">$730,000</p>
+            <p class="description">The cutting-edge of speed. 720HP, 0-60 in 2.5s.</p>
+            <button class="buy-btn">Order Now</button>
+        </section>
+
+        <section class="product-card">
+            <img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fauto-drive.pt%2Fwp-content%2Fuploads%2F2022%2F10%2F2023-porsche-911-carrera-t-in-gulf-blue-1.jpg&f=1&nofb=1&ipt=839510554375b82ebe83674cd3576beac1571268efb621d7c01d93ea622ee370" alt="Luxury Sports Car">
+            <h2>Porsche 911 Carrera T</h2>
+            <p class="price">$270,000</p>
+            <p class="description">Classical machine for the modern road. 600HP, 0-60 in 3.2s.</p>
+            <button class="buy-btn">Order Now</button>
+        </section>
+
+        <!-- Checkout Modal -->
+        <div id="checkout-modal" class="hidden">
+            <div class="modal-content">
+                <h3>Complete Your Purchase</h3>
+                <form id="payment-form">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" required placeholder="John Doe">
+
+                    <label for="address">Shipping Address</label>
+                    <input type="text" id="address" required placeholder="123 Luxury Ln">
+
+                    <label for="card">Credit Card Number (Demo Only)</label>
+                    <input type="text" id="card" required placeholder="0000 0000 0000 0000" maxlength="16">
+
+                    <div class="form-row">
+                        <div class="input-group1">
+                            <label for="expiry">Expiry</label>
+                            <input type="text" id="expiry" placeholder="MM/YY" maxlength="5">
+                        </div>
+                        <div class="input-group2">
+                            <label for="cvv">CVV</label>
+                            <input type="text" id="cvv" placeholder="123" maxlength="3">
+                        </div>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Place Order</button>
+                    <button type="button" id="close-btn" class="cancel-btn">Cancel</button>
+                </form>
+            </div>
+        </div>
+
+        <div id="success-message" class="hidden">
+            <h2>Thank you!</h2>
+            <p>Your order for the Aurelius GT-S has been placed successfully.</p>
+            <button onclick="location.reload()">Back to Shop</button>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
